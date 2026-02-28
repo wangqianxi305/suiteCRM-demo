@@ -1,0 +1,37 @@
+Tue Feb 24 2026 at 07:57:01 [28748][1][SECURITY] OutboundEmail::checkSavePermissions - not logged in - skipping check
+Tue Feb 24 2026 at 07:57:01 [28748][1][FATAL] User update error: Temp User is not retrieved at ID 1, boolean given
+Tue Feb 24 2026 at 07:57:01 [28748][1][FATAL] Email address save error
+Tue Feb 24 2026 at 07:57:12 [28748][1][FATAL] User update error: Temp User is not retrieved at ID seed_jim_id, boolean given
+Tue Feb 24 2026 at 07:57:12 [28748][1][FATAL] Email address save error
+Tue Feb 24 2026 at 07:57:12 [28748][1][FATAL] User update error: Temp User is not retrieved at ID seed_sarah_id, boolean given
+Tue Feb 24 2026 at 07:57:12 [28748][1][FATAL] Email address save error
+Tue Feb 24 2026 at 07:57:12 [28748][1][FATAL] User update error: Temp User is not retrieved at ID seed_sally_id, boolean given
+Tue Feb 24 2026 at 07:57:13 [28748][1][FATAL] Email address save error
+Tue Feb 24 2026 at 07:57:13 [28748][1][FATAL] User update error: Temp User is not retrieved at ID seed_max_id, boolean given
+Tue Feb 24 2026 at 07:57:13 [28748][1][FATAL] Email address save error
+Tue Feb 24 2026 at 07:57:13 [28748][1][FATAL] User update error: Temp User is not retrieved at ID seed_will_id, boolean given
+Tue Feb 24 2026 at 07:57:13 [28748][1][FATAL] Email address save error
+Tue Feb 24 2026 at 07:57:13 [28748][1][FATAL] User update error: Temp User is not retrieved at ID seed_chris_id, boolean given
+Tue Feb 24 2026 at 07:57:13 [28748][1][FATAL] Email address save error
+Tue Feb 24 2026 at 07:57:53 [28748][1][SECURITY] Invalid ext  logger_file_ext : ''.
+Tue Feb 24 2026 at 07:57:53 [28748][1][SECURITY] Setting logger_file_ext to '.log'.
+Tue Feb 24 2026 at 07:57:53 [28748][1][SECURITY] Setting logger_file_name to ''.
+Tue Feb 24 2026 at 07:57:53 [28748][1][SECURITY] Log file extension can't be blank.
+Tue Feb 24 2026 at 07:57:53 [28748][1][SECURITY] Setting logger_file_name to ''.
+Tue Feb 24 2026 at 07:57:53 [28748][1][SECURITY] Log file extension can't be blank.
+Wed Feb 25 2026 at 02:32:40 [14164][-none-][FATAL] Mysqli_query failed.
+Wed Feb 25 2026 at 02:32:40 [14164][-none-][FATAL]  Query Failed: SELECT id, name, symbol, conversion_rate FROM currencies WHERE status = 'Active' and deleted = 0: MySQL error 2006: MySQL server has gone away
+Wed Feb 25 2026 at 02:32:40 [14164][-none-][FATAL] Mysqli_query failed.
+Wed Feb 25 2026 at 02:32:40 [14164][-none-][FATAL] Unable to retrieve system settings Query Failed: SELECT category, name, value FROM config: MySQL error 2006: MySQL server has gone away
+Wed Feb 25 2026 at 02:32:45 [14164][-none-][FATAL] Could not connect to DB server localhost as root. port : 由于目标计算机积极拒绝，无法连接。
+Wed Feb 25 2026 at 02:32:49 [14164][-none-][FATAL] Could not connect to DB server localhost as root. port : 由于目标计算机积极拒绝，无法连接。
+Fri Feb 27 2026 at 04:18:52 [21596][1][FATAL] Mysqli_query failed.
+Fri Feb 27 2026 at 04:18:52 [21596][1][FATAL]  Query Failed: INSERT INTO sal_orders_line_items 
+                    (id, order_id, product_id, product_name, quantity, unit_price, tax_percent, line_total, deleted) 
+                    VALUES 
+                    ('8f9a5cb9-af7d-4a6e-ba00-3024eabee558', 'ae92914c-2776-4cef-99dc-f43c3f0848e5', '5faf8407-ed7c-4b2c-9a2a-93484cd94b31', Mac, 1, 10000.000000, 0, 10000.00, 0): MySQL error 1054: Unknown column 'Mac' in 'field list'
+Fri Feb 27 2026 at 04:18:52 [21596][1][FATAL] Mysqli_query failed.
+Fri Feb 27 2026 at 04:18:52 [21596][1][FATAL]  Query Failed: INSERT INTO sal_orders_line_items 
+                    (id, order_id, product_id, product_name, quantity, unit_price, tax_percent, line_total, deleted) 
+                    VALUES 
+                    ('43259cd6-1fc8-4704-83d8-8e71cd9c3e38', 'ae92914c-2776-4cef-99dc-f43c3f0848e5', '58eafec7-08bc-47dc-8f1c-a46d59e2ccd7', iPhone17, 2, 1000.000000, 0, 2000.00, 0): MySQL error 1054: Unknown column 'iPhone17' in 'field list'
